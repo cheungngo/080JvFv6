@@ -1,0 +1,97 @@
+============================================================================================================================
+  080JvF v6.1 — UNIFIED N05A HILL-OCCUPANCY + TISSUE-ACAT MULTI-ANCESTRY TWAS + REVISION ROBUSTNESS SUITE
+  Generated (UTC) : 2026-12-03 07:32:43 UTC | Human Drugs: 51 | Vet Excluded: 1 | Dedup: {'n_raw': 1276, 'n_pan_dropped': 12, 'n_dups_collapsed': 0, 'n_dedup': 940}
+  Top-10 Jaccard  : {'v6_hill_weighted': 1.0, 'v6_hill_uniform': 1.0} | min vs median Ki: {'spearman_rho': 0.9424, 'top10_jaccard': 0.6667, 'mean_abs_drank': 3.7647}
+============================================================================================================================
+[1] CONTINUOUS CLINICAL CALIBRATION (PILLINGER 2020 NMA, 2,000 PERMS)
+               model ancestry  n_matched  mean_abs_discord  rho_weight p_weight  rho_hdl_drop p_hdl_drop  rho_tg  rho_gluc
+    v6_hill_weighted  HDL_EUR         17             2.235       0.721 1.50e-03         0.827   5.00e-04   0.765     0.746
+      v6_hill_signed  HDL_EUR         17             2.235       0.699 5.00e-04         0.808   5.00e-04   0.744     0.724
+     v6_hill_uniform  HDL_EUR         17             2.706       0.664 4.00e-03         0.795   1.00e-03   0.738     0.681
+v6_medianKi_weighted  HDL_EUR         17             2.235       0.775 5.00e-04         0.875   5.00e-04   0.824     0.794
+  legacy_strongboost  HDL_EUR         17             3.882       0.495 2.70e-02         0.478   3.35e-02   0.435     0.563
+
+[2] PAIRED CLINICAL DISCORDANCE INFERENCE (WILCOXON SIGNED-RANK + 2,000-ITER BOOTSTRAP 95% CI, R1 #5)
+                              comparison  n_drugs  delta_mean_abs_discord  ci95_discord_lo  ci95_discord_hi  wilcoxon_stat wilcoxon_p  delta_rho_hdl  ci95_drho_hdl_lo  ci95_drho_hdl_hi  delta_rho_weight  ci95_drho_wt_lo  ci95_drho_wt_hi
+     v6_hill_weighted vs v6_hill_uniform       17                  -0.471           -1.118            0.118           18.0   1.63e-01          0.032            -0.080             0.169             0.056           -0.074            0.227
+  v6_hill_weighted vs legacy_strongboost       17                  -1.647           -3.237           -0.176           27.0   5.88e-02          0.350             0.004             0.775             0.225           -0.090            0.607
+v6_hill_weighted vs v6_medianKi_weighted       17                   0.000           -0.588            0.647           29.0   7.10e-01         -0.047            -0.296             0.144            -0.054           -0.295            0.171
+
+[3] SHARED AFFINITY-DOSE CONCORDANCE DECOMPOSITION (R1 #3)
+  {'rho_weighted_vs_uniform': 0.89, 'rho_weighted_vs_occ_only': 0.891, 'rho_uniform_vs_occ_only': 0.9992, 'rho_weighted_vs_twas_only': 0.633, 'partial_rho_wu_given_occ': -0.0147, 'shuffled_w_null_mean_rho': 0.8745, 'shuffled_w_null_sd_rho': 0.0472, 'shuffled_w_p95': 0.94}
+
+[4] TWAS MISSINGNESS TRIAD (NEUTRAL vs MEAN vs MEDIAN, 2,000 PERMS, R2 Min #3)
+missing_twas_mode  n_matched  mean_abs_discord  rho_weight p_weight  rho_hdl_drop p_hdl_drop  rho_tg  rho_gluc
+          neutral         17             2.235       0.721 5.00e-04         0.827   5.00e-04   0.765     0.746
+             mean         17             2.235       0.721 1.00e-03         0.827   5.00e-04   0.765     0.746
+           median         17             2.235       0.721 5.00e-04         0.827   5.00e-04   0.765     0.746
+
+[5] TWAS BETA-SWEEP ACROSS ANCESTRIES (R2 Maj #6)
+ beta  mean_top10_jaccard  mean_cross_anc_spearman  eur_rho_hdl_drop  eur_mean_abs_discord
+0.000               1.000                    1.000             0.827                 2.235
+0.045               1.000                    1.000             0.827                 2.235
+0.100               1.000                    0.999             0.826                 2.235
+0.250               0.867                    0.995             0.777                 2.706
+
+[6] 5-ANCESTRY TRANS-ANCESTRY HDL TWAS META-ANALYSIS (TOP 15 N05A RECEPTORS)
+  gene         class  lit_w  k_anc  meta_z   meta_p q_meta_bh  I2_pct sign_concord  pass_bonferroni
+ ADRB1    Adrenergic   0.08      5  10.168 2.77e-24  8.30e-23  96.115       5/5(+)             True
+ADRA2A    Adrenergic   0.32      5   3.622 2.92e-04  3.03e-03  83.004       4/5(+)             True
+ HTR2B  Serotonergic   0.00      5   3.612 3.03e-04  3.03e-03   0.000       5/5(+)             True
+SLC6A4   Transporter   0.06      5  -3.196 1.39e-03  1.05e-02  75.739       4/5(-)            False
+ADRA1A    Adrenergic   0.48      5  -2.575 1.00e-02  6.01e-02  71.217       4/5(-)            False
+ CHRM4    Muscarinic   0.22      5   2.447 1.44e-02  6.87e-02  89.335       3/5(+)            False
+  DRD4  Dopaminergic   0.10      5  -2.408 1.60e-02  6.87e-02  83.873       3/5(-)            False
+  DRD2  Dopaminergic   0.12      5  -2.141 3.23e-02  1.21e-01   0.000       5/5(-)            False
+ADRA1D    Adrenergic   0.00      5   1.904 5.69e-02  1.90e-01  78.798       3/5(+)            False
+ CHRM1    Muscarinic   0.28      5   1.761 7.82e-02  2.35e-01  50.053       4/5(+)            False
+ CHRM2    Muscarinic   0.00      5   1.684 9.21e-02  2.51e-01  31.789       4/5(+)            False
+  HRH1 Histaminergic   1.00      5   1.510 1.31e-01  3.27e-01  20.455       4/5(+)            False
+ HTR2A  Serotonergic   0.55      5   1.402 1.61e-01  3.51e-01  11.051       4/5(+)            False
+ ADRB2    Adrenergic   0.07      5   1.363 1.73e-01  3.51e-01  18.328       4/5(+)            False
+  HRH2 Histaminergic   0.00      5  -1.355 1.75e-01  3.51e-01   0.000       4/5(-)            False
+
+[7] CANDIDATE THRESHOLD SENSITIVITY GRID (R1 #4)
+ abs_meta_z_min  lit_w_max  n_candidates                genes
+           3.00        0.1             3 ADRB1, HTR2B, SLC6A4
+           3.00        0.2             3 ADRB1, HTR2B, SLC6A4
+           3.00        0.3             3 ADRB1, HTR2B, SLC6A4
+           3.22        0.1             2         ADRB1, HTR2B
+           3.22        0.2             2         ADRB1, HTR2B
+           3.22        0.3             2         ADRB1, HTR2B
+           4.00        0.1             1                ADRB1
+           4.00        0.2             1                ADRB1
+           4.00        0.3             1                ADRB1
+
+[8] LOGO & PAIRWISE LOO-2 SENSITIVITY vs. 2,000-PERMUTATION NULL (R1 #2)
+  Null baseline: mean=1.502, sd=0.417, p95=2.275
+          ablation  mean_abs_drank  max_abs_drank  null_z    emp_p
+LOO2(-HRH1,-HTR2C)           4.196             23     NaN       NA
+LOO2(-HRH1,-HTR2A)           3.922             19     NaN       NA
+LOO2(-HRH1,-CHRM3)           3.373             23     NaN       NA
+       LOGO(-HRH1)           3.255             23   4.202 1.00e-03
+      LOGO(-HTR2A)           2.510             10   2.415 2.60e-02
+     LOGO(-ADRA1A)           2.039             10   1.287 1.17e-01
+      LOGO(-HTR2C)           1.255             13  -0.593 7.23e-01
+       LOGO(-DRD4)           0.824              3  -1.627 9.82e-01
+       LOGO(-DRD3)           0.784              3  -1.721 9.90e-01
+       LOGO(-DRD2)           0.549              3  -2.285 1.00e+00
+      LOGO(-CHRM3)           0.078              1  -3.413 1.00e+00
+      LOGO(-HTR2B)           0.000              0  -3.601 1.00e+00
+      LOGO(-ADRB1)           0.000              0  -3.601 1.00e+00
+
+[9] OPENFDA FAERS WITHIN-N05A METABOLIC ROR AUDIT (KEY ANTIPSYCHOTICS)
+        drug  faers_total  faers_metabolic  metabolic_rate_pct  ror_within_n05a  ror_ci95_lo  ror_ci95_hi
+   clozapine        82471             1857               2.252            0.351        0.335        0.368
+  olanzapine        73012             3900               5.342            0.985        0.951        1.020
+  quetiapine       114028             5753               5.045            0.907        0.879        0.935
+paliperidone         8801              473               5.374            0.994        0.905        1.091
+ risperidone        64914             5353               8.246            1.745        1.691        1.802
+   asenapine         2092              170               8.126            1.552        1.326        1.816
+ ziprasidone         6958              678               9.744            1.916        1.768        2.077
+ haloperidol        27683             1858               6.712            1.282        1.220        1.346
+aripiprazole        43964             2833               6.444            1.234        1.185        1.285
+  lurasidone         3762              243               6.459            1.211        1.062        1.380
+
+Completed in 131.8s.
+============================================================================================================================

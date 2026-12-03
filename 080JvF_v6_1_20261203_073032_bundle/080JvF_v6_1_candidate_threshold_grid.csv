@@ -1,0 +1,10 @@
+abs_meta_z_min,lit_w_max,n_candidates,genes
+3.0,0.1,3,"ADRB1, HTR2B, SLC6A4"
+3.0,0.2,3,"ADRB1, HTR2B, SLC6A4"
+3.0,0.3,3,"ADRB1, HTR2B, SLC6A4"
+3.22,0.1,2,"ADRB1, HTR2B"
+3.22,0.2,2,"ADRB1, HTR2B"
+3.22,0.3,2,"ADRB1, HTR2B"
+4.0,0.1,1,ADRB1
+4.0,0.2,1,ADRB1
+4.0,0.3,1,ADRB1

@@ -1,0 +1,40 @@
+gene,receptor_class,lit_weight,n_drugs_assayed,n_strong_binders_lt10nM,rationale,reference
+HRH1,Histaminergic,1.0,42,20,Primary weight-gain & AMPK hyperphagia driver,Kroeze et al. 2003; Kim et al. 2007; Reynolds & Kirk 2010
+HTR2C,Serotonergic,0.92,38,10,Hypothalamic POMC satiety & insulin-resistance mediator,Tecott et al. 1995; Reynolds & Kirk 2010; Siafis et al. 2018
+CHRM3,Muscarinic,0.85,26,1,Pancreatic beta-cell insulin secretion & dysglycemia,Silvestre & Prous 2005; Weston-Green et al. 2013
+HTR2A,Serotonergic,0.55,44,29,Modulatory role in glucose homeostasis & lipid metabolism,Matsui-Sakata et al. 2005; Siafis et al. 2018
+ADRA1A,Adrenergic,0.48,32,13,Peripheral vascular/lipid & sympathetic glucose modulation,Kroeze et al. 2003; Matsui-Sakata et al. 2005
+ADRA1B,Adrenergic,0.48,17,8,Hepatic glycogenolysis & sympathetic metabolic tone,Matsui-Sakata et al. 2005
+HTR6,Serotonergic,0.42,35,8,Central feeding & energy-balance modulation,Heal et al. 2008; Siafis et al. 2018
+ADRA2A,Adrenergic,0.32,36,1,Pancreatic islet alpha-2A inhibition of insulin release,Rosengren et al. 2010; Siafis et al. 2018
+ADRA2B,Adrenergic,0.3,33,7,Adrenergic vascular & metabolic tone,Siafis et al. 2018
+ADRA2C,Adrenergic,0.3,34,5,Sympathetic outflow & catecholamine feedback,Siafis et al. 2018
+CHRM1,Muscarinic,0.28,31,3,Central cholinergic & secondary metabolic effects,Weston-Green et al. 2013
+HTR7,Serotonergic,0.25,37,15,Circadian & minor metabolic signaling,Siafis et al. 2018
+CHRM4,Muscarinic,0.22,22,2,Striatal/autonomic cholinergic modulation,Weston-Green et al. 2013
+CHRM5,Muscarinic,0.2,22,2,Minor central cholinergic/dopaminergic modulation,Weston-Green et al. 2013
+DRD3,Dopaminergic,0.18,49,36,Reward/feeding pathway; minor direct metabolic liability,Reynolds & Kirk 2010
+DRD2,Dopaminergic,0.12,49,40,Primary antipsychotic efficacy target; low direct metabolic weight,Kroeze et al. 2003; Siafis et al. 2018
+DRD4,Dopaminergic,0.1,42,25,Low direct metabolic prior; exploratory lipid association,Siafis et al. 2018
+HTR1A,Serotonergic,0.08,44,7,Partial-agonist protective/neutral metabolic profile,Newman-Tancredi & Kleven 2011
+ADRB1,Adrenergic,0.08,21,0,Cardiac/lipolytic beta-1 receptor; weak N05A binding prior,Standard pharmacology; low antipsychotic prior
+ADRB2,Adrenergic,0.07,24,0,Hepatic/adipose lipolysis; weak N05A binding prior,Standard pharmacology; low antipsychotic prior
+SLC6A4,Transporter,0.06,15,0,Serotonin reuptake; minimal direct antipsychotic metabolic prior,Standard pharmacology
+SIGMAR1,Sigma,0.05,17,2,Minimal established antipsychotic metabolic weight,Standard pharmacology
+SLC6A2,Transporter,0.05,27,1,Norepinephrine reuptake; minimal direct metabolic prior,Standard pharmacology
+SLC6A3,Transporter,0.04,35,0,Dopamine reuptake; minimal direct metabolic prior,Standard pharmacology
+HTR2B,Serotonergic,0.0,25,10,Unweighted exploratory N05A receptor (w=0.00 in weighted mode),Included in uniform & TWAS discovery screens
+DRD1,Dopaminergic,0.0,48,3,Unweighted exploratory N05A receptor (w=0.00 in weighted mode),Included in uniform & TWAS discovery screens
+HTR1D,Serotonergic,0.0,25,3,Unweighted exploratory N05A receptor (w=0.00 in weighted mode),Included in uniform & TWAS discovery screens
+ADRA1D,Adrenergic,0.0,10,2,Unweighted exploratory N05A receptor (w=0.00 in weighted mode),Included in uniform & TWAS discovery screens
+HTR1B,Serotonergic,0.0,21,2,Unweighted exploratory N05A receptor (w=0.00 in weighted mode),Included in uniform & TWAS discovery screens
+DRD5,Dopaminergic,0.0,20,1,Unweighted exploratory N05A receptor (w=0.00 in weighted mode),Included in uniform & TWAS discovery screens
+HRH2,Histaminergic,0.0,16,1,Unweighted exploratory N05A receptor (w=0.00 in weighted mode),Included in uniform & TWAS discovery screens
+HTR3A,Serotonergic,0.0,29,1,Unweighted exploratory N05A receptor (w=0.00 in weighted mode),Included in uniform & TWAS discovery screens
+ADRB3,Adrenergic,0.0,4,0,Unweighted exploratory N05A receptor (w=0.00 in weighted mode),Included in uniform & TWAS discovery screens
+CHRM2,Muscarinic,0.0,32,0,Unweighted exploratory N05A receptor (w=0.00 in weighted mode),Included in uniform & TWAS discovery screens
+HRH3,Histaminergic,0.0,19,0,Unweighted exploratory N05A receptor (w=0.00 in weighted mode),Included in uniform & TWAS discovery screens
+HRH4,Histaminergic,0.0,19,0,Unweighted exploratory N05A receptor (w=0.00 in weighted mode),Included in uniform & TWAS discovery screens
+HTR1E,Serotonergic,0.0,18,0,Unweighted exploratory N05A receptor (w=0.00 in weighted mode),Included in uniform & TWAS discovery screens
+HTR1F,Serotonergic,0.0,7,0,Unweighted exploratory N05A receptor (w=0.00 in weighted mode),Included in uniform & TWAS discovery screens
+HTR5A,Serotonergic,0.0,21,0,Unweighted exploratory N05A receptor (w=0.00 in weighted mode),Included in uniform & TWAS discovery screens
